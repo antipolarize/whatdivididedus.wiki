@@ -1,3 +1,5 @@
+#2016: What divided us?
+
 The 2016 election result is a stunning blow given the effort and passion that so many poured into this season (even if only in the hope of preserving existing human rights and not through enthusiasm for any candidate). What went wrong? I expect numerous political post-mortems, but I am more interested in the **social post-mortem**. 
 
 If we don't - thoroughly - understand how our present-elect found resonance with the - at minimum - 59 million Americans who voted for him, we're unlikely to make future progress against racism, misogyny, xenophobia, or any other form of social fear or hatred. 
