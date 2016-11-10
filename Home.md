@@ -15,7 +15,9 @@ I have a theory as to how white, Clinton-voting liberals failed:
 
 But I don't fully comprehend the scope of Trump's appeal - I just know we got a whole lot wrong.
 
-I'm a 26yo cis white male. I want a strategy that involves concrete behavioral changes cis white people can take to 
+I'm a 26yo cis white male. I want a strategy that involves concrete behavioral changes cis white people can take to:
+
+
 1. Mitigate the upcoming expected erosion in human rights, both directly through actions, and indirectly though discussion of things like privilege, trans rights, institutionalized racism, gender, mental health, rape culture, consent, the Geneva convention, employment discrimination, microaggressions, voter ID laws, etc.
 2. Expand their circle of influence past those who already agree with them.
 3. Start immunizing their white friends against extremism and manipulative rhetoric.
